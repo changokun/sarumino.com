@@ -17,7 +17,7 @@ export function Home() {
 	const skills = [
 		{ name: "PHP", level: 88, description: "I was very proficient back in v5, but it’s been a while." },
 		{ name: "ColdFusion", level: 99, description: "I’ve been working in ColdFusion since MacroMedia days. Lucee, too." },
-		{ name: "React", level: 45, description: "I’ve only done amateur development, like this site. Other examples to come." },
+		{ name: "React", level: 45, description: "I built Common Era, Hair by Renee Klein, Xanguine and this site with React. See the portfolio links below." },
 		{ name: "JavaScript", level: 80, description: "I can learn more. I know enough to accomplish what I need so far." },
 		{ name: "Node.js", level: 65, description: "I’ve made several express sites, escape room controls, and basic utilities." },
 		{ name: "Python", level: 25, description: "Whenever a friend wants to try programming, I help them learn some Python" },
@@ -295,7 +295,10 @@ export function Home() {
 				</div>
 				<div className="grid md:grid-cols-2 gap-8">
 					{portfolioLinks.map((post) => (
-						<div className="p-6 group bg-card border border-border rounded-lg overflow-hidden hover:shadow-lg transition-all">
+						<div
+							key={post.title}
+							className={`p-6 group bg-card border border-border rounded-lg overflow-hidden hover:shadow-lg transition-all ${post.featured ? "md:col-span-2" : ""}`}
+						>
 							<h3 className="mb-3 group-hover:text-primary transition-colors">
 								{post.title}
 							</h3>

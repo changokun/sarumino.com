@@ -31,6 +31,12 @@ export default defineConfig({
     },
   },
 
+  // Dev server only; `vite build` ignores this. Vite's default, 5173, is used by other projects.
+  server: {
+    port: 5180,
+    strictPort: true,
+  },
+
   // File types to support raw imports. Never add .css, .tsx, or .ts files to this.
   assetsInclude: ['**/*.svg', '**/*.csv'],
 })

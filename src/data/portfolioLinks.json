@@ -1,34 +1,57 @@
 [
 	{
+		"title": "Common Era",
+		"featured": true,
+		"tags": ["Self", "React", "TypeScript", "mongodb", "nosql", "expressjs"],
+		"description": "This is a free history game: draw an event with its year hidden, then find its place on your timeline. It has more than 400 events, from hundreds of millions of years ago to the 2020s. You can play alone or pass one device around a group, and signing in keeps track of your results. I built the front end in React, and the back end is an Express API with MongoDB. Automated tests run on every pull request, and the public pages are prerendered so search engines can read them.",
+		"ctas": [
+			{
+				"href": "https://commoneragame.com/",
+				"text": "Play Common Era"
+			},
+			{
+				"href": "https://github.com/changokun/commoneragame",
+				"text": "See the front-end code on GitHub"
+			}
+		]
+	},
+	{
+		"href": "https://hairbyreneeklein.com/",
+		"title": "Hair by Renee Klein",
+		"tags": ["Client", "React", "Next.js", "TypeScript", "Tailwind CSS"],
+		"description": "This is the website of an independent hair stylist in Porto, Portugal. Visitors can see services and prices, read reviews, and book online. It has structured data for search engines, legal and privacy pages in English and Portuguese, and a Google map that loads only when a visitor asks for it."
+	},
+	{
 		"href": "https://sportsfanstravel.com",
 		"title": "Sports Fans Travel",
 		"tags": ["Client", "Shopify"],
 		"description": "Sports Fans Travel brings American Football fans abroad for NFL and college games in great cities like Dublin or Rio and they throw great parties and tailgates. Their site is hosted on Shopify, which has its own template language. I have expanded their product pages and SEO strategies over the last several months. We are currently working on a fresh design."
-	}, {
-		"href": "https://commoneragame.com/",
-		"title": "Common Era",
-		"tags": ["Self", "React", "mongodb", "nosql", "expressjs"],
-		"description": "This is a history (learning) game that I built in React for the front end and a MERN stack for the back end."
-	}, {
-		"href": "https://tic-tac-toe.sarumino.com/",
-		"title": "Tic Tac Toe",
-		"tags": ["Self", "React", "mongodb", "nosql", "expressjs"],
-		"description": "This is the classic Tic Tac Toe game that I built in React for the front end and a MERN stack for the back end."
-	}, {
+	},
+	{
+		"href": "https://xanguine.com/",
+		"title": "Xanguine",
+		"tags": ["React", "TypeScript", "Vite", "Tailwind CSS"],
+		"description": "This is the website of Xanguine, which builds websites for small businesses from Portugal. Visitors can read it in English, Portuguese or Spanish, and there are forms for getting in touch and for applying to the sales job."
+	},
+	{
 		"ctas": [
 			{
 				"href": "https://bestmadridtailgate.com/",
 				"text": "View the Best Madrid Tailgate site"
-			}, {
+			},
+			{
 				"href": "https://bestlondontailgate.com/",
 				"text": "View the Best London Tailgate site"
-			}, {
+			},
+			{
 				"href": "https://bestdublintailgate.com/",
 				"text": "View the Best Dublin Tailgate site"
-			}, {
+			},
+			{
 				"href": "https://bestparistailgate.com/",
 				"text": "View the Best Paris Tailgate for Steelers Fans"
-			}, {
+			},
+			{
 				"href": "https://whodatparis.com/",
 				"text": "View the Best Paris Tailgate for Saints Fans"
 			}
@@ -36,5 +59,11 @@
 		"title": "Tailgate Series",
 		"tags": ["Client", "expressjs"],
 		"description": "These sites promote some of the many tailgate parties that Sports Fans Travel puts together. It is a simple express js site tailored to the client’s needs."
-	}	
+	},
+	{
+		"href": "https://tic-tac-toe.sarumino.com/",
+		"title": "Tic Tac Toe",
+		"tags": ["Self", "React", "mongodb", "nosql", "expressjs"],
+		"description": "This is the classic Tic Tac Toe game that I built in React for the front end and a MERN stack for the back end."
+	}
 ]
