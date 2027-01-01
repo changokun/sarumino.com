@@ -1,0 +1,40 @@
+[
+	{
+		"href": "https://sportsfanstravel.com",
+		"title": "Sports Fans Travel",
+		"tags": ["Client", "Shopify"],
+		"description": "Sports Fans Travel brings American Football fans abroad for NFL and college games in great cities like Dublin or Rio and they throw great parties and tailgates. Their site is hosted on Shopify, which has its own template language. I have expanded their product pages and SEO strategies over the last several months. We are currently working on a fresh design."
+	}, {
+		"href": "https://commoneragame.com/",
+		"title": "Common Era",
+		"tags": ["Self", "React", "mongodb", "nosql", "expressjs"],
+		"description": "This is a history (learning) game that I built in React for the front end and a MERN stack for the back end."
+	}, {
+		"href": "https://tic-tac-toe.sarumino.com/",
+		"title": "Tic Tac Toe",
+		"tags": ["Self", "React", "mongodb", "nosql", "expressjs"],
+		"description": "This is the classic Tic Tac Toe game that I built in React for the front end and a MERN stack for the back end."
+	}, {
+		"ctas": [
+			{
+				"href": "https://bestmadridtailgate.com/",
+				"text": "View the Best Madrid Tailgate site"
+			}, {
+				"href": "https://bestlondontailgate.com/",
+				"text": "View the Best London Tailgate site"
+			}, {
+				"href": "https://bestdublintailgate.com/",
+				"text": "View the Best Dublin Tailgate site"
+			}, {
+				"href": "https://bestparistailgate.com/",
+				"text": "View the Best Paris Tailgate for Steelers Fans"
+			}, {
+				"href": "https://whodatparis.com/",
+				"text": "View the Best Paris Tailgate for Saints Fans"
+			}
+		],
+		"title": "Tailgate Series",
+		"tags": ["Client", "expressjs"],
+		"description": "These sites promote some of the many tailgate parties that Sports Fans Travel puts together. It is a simple express js site tailored to the client’s needs."
+	}	
+]

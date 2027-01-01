@@ -1,0 +1,16 @@
+# Dependencies and build output
+node_modules/
+dist/
+
+# API keys and local settings (.env.example shows what's needed)
+.env
+.env.*
+!.env.example
+
+# Private deploy notes
+notes.txt
+
+# Files set aside by the pre-publish cleanup
+_set-aside/
+
+.DS_Store
